@@ -134,3 +134,10 @@ The application will open in your browser.
 - Improve model generalization using diverse transaction datasets.
 - Enhance the application with interactive fraud analytics and visualizations.
 
+## Application Screenshots
+
+### Fraud Prediction Results
+![Fraud Predictions](screenshots/fraud_predictions.png)
+
+### Model Performance
+![Model Performance](screenshots/model_performance.png)
