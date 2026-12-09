@@ -141,3 +141,7 @@ The application will open in your browser.
 
 ### Model Performance
 ![Model Performance](screenshots/model_performance.png)
+
+
+## Live Demo
+[Launch Credit Card Fraud Detection App](https://credit-card-fraud-detection-machinelearning.streamlit.app/)
